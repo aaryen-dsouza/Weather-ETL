@@ -1,0 +1,7 @@
+# Astro Runtime includes the following pre-installed providers packages: https://www.astronomer.io/docs/astro/runtime-image-architecture#provider-packages
+
+# Needed for HttpHook in etlweather DAG
+apache-airflow-providers-http
+
+# Needed for PostgresHook in etlweather DAG
+apache-airflow-providers-postgres

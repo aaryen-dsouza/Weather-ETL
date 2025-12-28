@@ -1,0 +1,47 @@
+.git
+.env
+.DS_Store
+airflow_settings.yaml
+__pycache__/
+.astro/
+.venv
+airflow-webserver.pid
+webserver_config.py
+airflow.cfg
+airflow.db
+
+# Additional ignores
+# Python artifacts
+*.py[cod]
+*.pyo
+*.so
+*.egg-info/
+.eggs/
+.build/
+dist/
+pip-wheel-metadata/
+
+# Airflow local runtime files
+logs/
+
+# Environment files (variants)
+.env.*
+*.env
+
+# Editor/OS-specific
+.vscode/
+.idea/
+Thumbs.db
+
+# Tests and coverage
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Docker-related
+*.tar
+
+# Optional local database/volume directories (if created)
+postgres_data/
+pgdata/
